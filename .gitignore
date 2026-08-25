@@ -34,3 +34,7 @@ _metadata/
 # OS
 .DS_Store
 Thumbs.db
+
+# ElevenLabs secrets and outputs
+elevenlabs/.env
+elevenlabs/*.mp3
