@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "gemini-notebook-mcp": {
+      "command": "d:\\testoftest\\flow-agent\\.agents\\plugins\\gemini-notebook-mcp\\venv\\Scripts\\notebooklm-mcp.exe"
+    }
+  }
+}
